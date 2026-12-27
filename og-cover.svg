@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Lebanon TN Dumpsters — roll-off dumpster rental in Lebanon and Wilson County, TN">
+<rect width="1200" height="630" fill="#10222f"/>
+<rect width="1200" height="630" fill="url(#g)"/>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#20506e"/><stop offset="1" stop-color="#10222f"/></linearGradient></defs>
+<g><path d="M120 430 L520 430 L498 520 L142 520 Z" fill="#e07b24"/><rect x="104" y="408" width="432" height="20" rx="6" fill="#b85e14"/><g stroke="#000000" stroke-opacity=".18" stroke-width="10"><path d="M190 414 L182 514"/><path d="M270 414 L268 514"/><path d="M350 414 L352 514"/><path d="M430 414 L438 514"/></g><rect x="560" y="452" width="380" height="14" rx="4" fill="#7d93a5"/><path d="M880 452 L880 392 Q880 380 892 380 L950 380 Q964 380 974 392 L996 420 L996 452 Z" fill="#dfe8ef"/><polygon points="898 388 936 388 936 424 898 424" fill="#7fb2dd"/><rect x="180" y="540" width="34" height="34" rx="17" fill="#141c24"/><rect x="420" y="540" width="34" height="34" rx="17" fill="#141c24"/><rect x="920" y="540" width="34" height="34" rx="17" fill="#141c24"/></g>
+<text x="90" y="150" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" fill="#ffffff">Lebanon TN Dumpsters</text>
+<text x="90" y="222" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#f4c48a">Roll-off rental · Lebanon &amp; Wilson County, TN</text>
+<text x="90" y="290" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#dbe5ee">10–40 yard boxes · Estimated 20 yd $450–$650</text>
+</svg>
