@@ -23,3 +23,7 @@ Lebanon TN Dumpsters coordinates delivery, pickup and disposal with independent 
 - [Gallatin, TN](https://lebanontndumpsters.com/service-areas/gallatin.html)
 - [Watertown, TN](https://lebanontndumpsters.com/service-areas/watertown.html)
 - [Hartsville, TN](https://lebanontndumpsters.com/service-areas/hartsville.html)
+
+## Full content
+
+- [Full site content (llms-full.txt)](https://lebanontndumpsters.com/llms-full.txt): the complete text of every page on this site, for AI crawlers and search engines.
